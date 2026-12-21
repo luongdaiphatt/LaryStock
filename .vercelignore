@@ -1,0 +1,11 @@
+﻿node_modules/
+.next/
+.next-dev/
+.vercel/
+imports/
+migration-export/
+.mongo-export-temp/
+.env*
+*.zip
+*.xlsx
+*.tsbuildinfo
